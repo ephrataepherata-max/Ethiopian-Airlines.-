@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ethiopian Airlines | Domestic Explorer</title>
+  <link rel="stylesheet" href="dds.css">
+  <script type="text/JavaScript"   src="dd.js"></script>
+  
+</head>
+<body>
+  
+<header class="header">
+  
+    
+
+  <div class="logo">
+    <h1>ETHIOPIAN AIRLINES</h1>
+    <p style="font-weight: bold;">The New Spirit of Africa</p>
+  </div>
+  </header>
+  <div id="nav">
+  <nav>
+    <a href="#home" class="active" onclick="showPage('home',this)">Home</a>
+    <a href="#cities" onclick="showPage('cities',this)">Cities</a>
+    <a href="#about" onclick="showPage('about',this)">About Us</a>
+    <a href="#contact" onclick="showPage('contact',this)">Contact Us</a>
+    <a href="#booking" onclick="showPage('booking',this)">Booking</a>
+  </nav>
+  
+</div>
+<!--homepage-->
+<main>
+  <section id="home" class="page active">
+    <div class="hero">
+      <div>
+        <h1>Discover Ethiopia by Air</h1>
+        <p>Explore Ethiopian cities, airports, local cultures and beautiful destinations.</p>
+        <button type="button" onclick="showPage('cities')">Explore Destinations</button>
+        <button type="button" onclick="showPage('booking')" style="background:#f2c230;color:#17302b">
+          Book a Flight</button>
+      </div>
+    </div>
+    <div class="intro">
+      <h2>Welcome to Ethiopian Airlines Domestic Explorer</h2>
+      <p>Discover domestic destinations, find airport locations and try our flight booking form.</p>
+      <button type="button" onclick="showPage('booking')">Go to Booking</button>
+    </div>
+  </section>
+
+  <!--citypage-->
+
+  <section id="cities" class="page">
+    <div class="section-title">
+      <h1>Domestic Destinations</h1>
+      <p>Select a city to explore its airport location.</p>
+    </div>
+    <div class="cities-grid">
+      <article class="destination">
+        <img src="add.jpg" alt="Addis Ababa" onerror="this.style.display='none'">
+        <div class="overlay"><h2>Addis Ababa</h2><p>Bole International Airport</p>
+          <button onclick="showAirport('addis')">Find Airport</button></div>
+      </article>
+      <article class="destination">
+        <img src="b1.jpg" alt="Bahir Dar" onerror="this.style.display='none'">
+        <div class="overlay"><h2>Bahir Dar</h2><p>Bahir Dar Airport</p>
+          <button onclick="showAirport('bahir')">Find Airport</button></div>
+      </article>
+      <article class="destination">
+        <img src="g1.jpg" alt="Gondar" onerror="this.style.display='none'">
+        <div class="overlay"><h2>Gondar</h2><p>Atse Tewodros Airport</p>
+          <button onclick="showAirport('gondar')">Find Airport</button></div>
+      </article>
+      <article class="destination">
+        <img src="hh.jpg" alt="Hawassa" onerror="this.style.display='none'">
+        <div class="overlay"><h2>Hawassa</h2><p>Hawassa Airport</p>
+          <button onclick="showAirport('hawassa')">Find Airport</button>
+        </div>
+      </article>
+      <article class="destination">
+        <img src="dira.jpg" alt="Dire Dawa" onerror="this.style.display='none'">
+        <div class="overlay"><h2>Dire Dawa</h2><p>Dire Dawa Airport</p>
+          <button onclick="showAirport('diredawa')">Find Airport</button>
+        </div>
+      </article>
+    </div>
+    <div class="airport-section">
+      <h2>Find Your Airport on the Map</h2>
+      <div id="airport-info" class="airport-info">Select a city above to find its airport.</div>
+      <iframe id="map" title="Airport map" src="https://maps.google.com/maps?q=Ethiopia&z=6&output=embed" loading="lazy"></iframe>
+    </div>
+  </section>
+  <!--aboutus-->
+
+  <section id="about" class="page">
+    <div class="normal-page">
+      <h1>About Our Project</h1>
+      <p>Ethiopian Airlines Domestic Flight Explorer is a project designed to help visitors discover Ethiopian cities and their airport locations.</p>
+      <h2>Our mission</h2>
+      <p>To make discovering Ethiopian cities and airport locations simple and easy.</p>
+      <h2>our vision</h2>
+      <p>To provide a simple and user-friendly platform for exploring domestic destinations in Ethiopia</p>
+      <h2>our purpose</h2>
+      <p>To make it easire for people to identify airports and understand their locations relative to different ethiopian cities</p>
+      <h2>Technologies Used</h2>
+      <p>HTML – Website structure</p><p>CSS – Website design</p><p>JavaScript – Interactive navigation, airport finder and booking form</p>
+    
+    </div>
+  </section>
+
+  <!--conetact as-->
+
+  <section id="contact" class="page">
+    <div class="normal-page">
+      <h1>Contact Us</h1>
+      <p>Welcome to Ethiopian Airlines Domestic Explorer.</p>
+      <h3>Contact Information</h3>
+      <p>Website: www.bduDS.com</p>
+      <p>Email: info@datasience.com</p>
+      <p>Location:peda,Bahir dar, Ethiopia</p>
+    </div>
+  </section>
+
+  <!--booking-->
+
+  <section id="booking" class="page">
+    <div class="booking-wrap">
+      <div class="section-title">
+        <h1>Flight Booking</h1>
+        <p>Enter your passenger and flight details.</p>
+        </div>
+      <div class="booking-card">
+        <form id="flightForm">
+          <fieldset>
+            <legend>Passenger and Flight Details</legend>
+            <div class="form-grid">
+              <label>Full name
+                <input type="text" name="name" placeholder="Enter your full name" required>
+              </label>
+              <label>Email address
+                <input type="email" name="email" placeholder="example@email.com" required>
+              </label>
+              <label>Departure airport
+                <select name="from" id="from" required>
+                  <option value="">Choose departure airport</option>
+                  <option value="Addis Ababa (ADD)">Addis Ababa — ADD</option>
+                  <option value="Bahir Dar (BJR)">Bahir Dar — BJR</option>
+                  <option value="Dire Dawa (DIR)">Dire Dawa — DIR</option>
+                  <option value="Gondar (GDQ)">Gondar — GDQ</option>
+                  <option value="Hawassa (AWA)">Hawassa — AWA</option>
+                </select>
+              </label>
+              <label>Arrival airport
+                <select name="to" id="to" required>
+                  <option value="">Choose arrival airport</option>
+                  <option value="Addis Ababa (ADD)">Addis Ababa — ADD</option>
+                  <option value="Bahir Dar (BJR)">Bahir Dar — BJR</option>
+                  <option value="Dire Dawa (DIR)">Dire Dawa — DIR</option>
+                  <option value="Gondar (GDQ)">Gondar — GDQ</option>
+                  <option value="Hawassa (AWA)">Hawassa — AWA</option>
+                </select>
+              </label>
+              <label>Travel date
+                <input type="date" name="date" id="travelDate" required>
+              </label>
+              <label>Passengers
+                <select name="passengers" required>
+                  <option value="1">1 passenger</option><option value="2">2 passengers</option>
+                  <option value="3">3 passengers</option><option value="4">4 passengers</option>
+                  <option value="5">5 passengers</option>
+                </select>
+              </label>
+              <label class="full"> <span> </span>
+                <button type="submit">Submit Booking Request</button>
+              </label>
+              
+            </div>
+          </fieldset>
+          <p id="result" role="status" aria-live="polite"></p>
+          <p class="small-note">Student project demonstration only. This form does not purchase a ticket or send a real booking to Ethiopian Airlines.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <h3>ETHIOPIAN AIRLINES</h3>
+  <p>Domestic Flight Explorer</p>
+  <p>Explore Ethiopia with us.</p>
+  <p>© 2026 Domestic Explorer</p>
+</footer>
+</body>
+</html>
